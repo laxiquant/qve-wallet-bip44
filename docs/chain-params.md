@@ -89,8 +89,6 @@ TIP = paid_fee - BASE   # default tip = 0; TIP → miner; BASE burned (Phase 1)
 Do **not** use Fee v1 amount-percentage or fixed 0.01 QVE. Light wallets should set
 fee to the conventional BASE (see node `GetConventionalFee` / ZIP-317).
 
-See [docs/fee-v2.md](../docs/fee-v2.md).
-
 ## PoW / timing
 
 - Pre/Post-Blossom PoW target spacing inherited from Zcash constants.
@@ -102,4 +100,3 @@ See [docs/fee-v2.md](../docs/fee-v2.md).
 - `Qcash/Qve/src/chainparams.cpp`
 - `Qcash/Qve/src/amount.h`
 - `Qcash/Qve/src/consensus/params.{h,cpp}`
-- `Qcash/Qvewallet/QVE_CONNECTION_CONFIG.md`
